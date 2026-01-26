@@ -1,7 +1,7 @@
 {
-    "mcpServers": [
-        "apiiro-guardian":[
-            "url": "https://mcp/apiiro.com/mcp"
-        ]
-    ]
+  "mcpServers": {
+    "apiiro-guardian": {
+      "url": "https://mcp.apiiro.com/mcp"
+    }
+  }
 }
