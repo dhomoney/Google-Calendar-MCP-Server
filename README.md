@@ -57,6 +57,17 @@ On the first run, the server will:
 
 Future runs will use the saved token automatically.
 
+## Docker Deployment
+
+You can run the Google Calendar MCP Server in Docker for easier deployment and isolation. See **[DOCKER.md](DOCKER.md)** for comprehensive Docker setup instructions.
+
+**Quick Start:**
+1. Authenticate locally first (one-time): `python server.py`
+2. Build and run: `docker-compose build && docker-compose up -d`
+3. Configure your MCP client to use: `docker exec -i google-calendar-mcp python -u server.py`
+
+See DOCKER.md for detailed instructions, troubleshooting, and advanced configurations.
+
 ## Available Tools
 
 ### list_events

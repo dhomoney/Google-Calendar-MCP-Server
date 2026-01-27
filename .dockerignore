@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Documentation (not needed in image)
+*.md
+!README.md
+
+# Git
+.git/
+.gitignore
+
+# Credentials (should be volume-mounted, never in image)
+*.json
+credentials.json
+token.json
+.config/
+
+# Testing
+test_setup.py
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
