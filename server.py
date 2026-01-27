@@ -36,8 +36,14 @@ def get_calendar_service():
         return calendar_service
     
     creds = None
-    token_path = os.path.expanduser('~/.config/google-calendar-mcp/token.json')
-    credentials_path = os.path.expanduser('~/.config/google-calendar-mcp/credentials.json')
+    token_path = os.environ.get(
+        'GOOGLE_CALENDAR_TOKEN_PATH',
+        os.path.expanduser('~/.config/google-calendar-mcp/token.json')
+    )
+    credentials_path = os.environ.get(
+        'GOOGLE_CALENDAR_CREDENTIALS_PATH',
+        os.path.expanduser('~/.config/google-calendar-mcp/credentials.json')
+    )
     
     # The token.json stores the user's access and refresh tokens
     if os.path.exists(token_path):
